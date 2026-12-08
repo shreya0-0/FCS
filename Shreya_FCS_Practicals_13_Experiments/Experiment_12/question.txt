@@ -1,0 +1,4 @@
+Experiment 12: Virtualization and Virtual Machine Operations
+
+Practical task:
+Use an approved hypervisor to create and install a virtual machine, allocate resources responsibly, inspect its guest system, and practise snapshots. A snapshot is not a separate backup.

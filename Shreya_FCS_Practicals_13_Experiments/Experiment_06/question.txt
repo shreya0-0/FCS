@@ -1,0 +1,4 @@
+Experiment 06: Linux Memory Management
+
+Practical task:
+Inspect memory with free and vmstat, allocate and release memory with malloc.c, and query the program break with break.c. sbrk() is an older interface; use malloc() for ordinary allocation.

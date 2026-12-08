@@ -1,0 +1,4 @@
+Experiment 09: GitHub Repository and Synchronization
+
+Practical task:
+Create an empty GitHub repository, connect it as a remote, and practise fetch, pull, push, and clone. Replace USER/REPO with your own repository. Never include passwords or tokens in code or screenshots; do not force-push shared work.

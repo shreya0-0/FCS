@@ -1,0 +1,4 @@
+Experiment 03: Directory-Oriented Commands
+
+Practical task:
+Use pwd and path navigation, create nested folders, move between directories, and remove empty directories only after checking their contents.

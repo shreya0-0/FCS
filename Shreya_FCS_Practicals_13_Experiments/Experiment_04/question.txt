@@ -1,0 +1,4 @@
+Experiment 04: Basic Linux and User Status Commands
+
+Practical task:
+Check account identity, user permissions, terminal, command help and history, system details, uptime, memory, date, and calendar. Administrative commands require permission.

@@ -1,0 +1,4 @@
+Experiment 05: Process Management Using System Calls
+
+Practical task:
+Compile and run the C examples for fork(), exec(), and wait(). Observe the parent and child processes and inspect process IDs and status.
